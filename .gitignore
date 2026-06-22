@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / tooling
+.cursor/
+.DS_Store
+
+# Debug logs (if regenerated)
+.cursor/debug-*.log
